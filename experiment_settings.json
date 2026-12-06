@@ -1,0 +1,29 @@
+{
+    "random_state": 42,
+    "training_images": 60000,
+    "test_images": 10000,
+    "cross_validation": "Stratified 3-Fold",
+    "development_size": 20000,
+    "best_hog_cell_size": [
+        4,
+        4
+    ],
+    "best_rbf_C": 5.0,
+    "best_rbf_gamma": "0.1",
+    "best_pca_components": 150,
+    "best_cv_macro_f1": 0.8966750161976197,
+    "lbp_parameters": {
+        "P": 8,
+        "R": 1,
+        "method": "uniform"
+    },
+    "cnn_architecture": [
+        "Conv2D-32",
+        "MaxPooling2D",
+        "Conv2D-64",
+        "MaxPooling2D",
+        "Dense-128",
+        "Dropout",
+        "Dense-10"
+    ]
+}

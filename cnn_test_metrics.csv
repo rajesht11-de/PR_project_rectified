@@ -1,0 +1,2 @@
+Model,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Training_Time,Prediction_Time
+Small CNN,0.9136,0.9135245928162096,0.9136,0.9127106648981902,635.7587904930115,5.530167818069458
